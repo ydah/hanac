@@ -1,0 +1,27 @@
+# Ruby
+/.bundle/
+/vendor/bundle/
+/coverage/
+/pkg/
+*.gem
+
+# Test and debug output
+/tmp/
+/log/
+*.log
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Project-local assistant state
+/.serena/
